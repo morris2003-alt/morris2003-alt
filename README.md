@@ -34,9 +34,10 @@ Built my own 2D FEM solver and SIMP topology optimizer that match a published be
 
 | | School | Degree | |
 |---|---|---|---|
-| 🎓 | **National Chung Hsing University (NCHU)** | B.S. in Civil Engineering | Sep 2021 – Jun 2026 |
+| 🎓 | **National Chung Hsing University (NCHU)** | B.S. in Civil Engineering | Feb 2023 – Jun 2026 |
+| 🌱 | **National Chung Hsing University (NCHU)** | B.S. program, Soil and Environmental Sciences (transferred out) | Sep 2021 – Jan 2023 |
 
-Final four-semester GPA **4.00 / 4.30**. Relevant coursework: Theory of Elasticity (graduate, A), Probability Approach to Structural Engineering (graduate, A+), Dynamics (A+), Mechanics of Materials (A-), Machine Learning (A), Artificial Intelligence (A+).
+Started in the Dept. of Soil and Environmental Sciences, then transferred into Civil Engineering via competitive qualification in Feb 2023. Final four-semester GPA **4.00 / 4.30**. Relevant coursework: Theory of Elasticity (graduate, A), Probability Approach to Structural Engineering (graduate, A+), Dynamics (A+), Mechanics of Materials (A-), Machine Learning (A), Artificial Intelligence (A+).
 
 ---
 
@@ -53,11 +54,14 @@ Final four-semester GPA **4.00 / 4.30**. Relevant coursework: Theory of Elastici
 
 ### Skills & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=python,matlab,git,github,vscode&perline=10)](https://skillicons.dev)
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,matlab,autocad,sketchup,git,github,vscode&perline=10" height="48" alt="Python, MATLAB, AutoCAD, SketchUp, Git, GitHub, VS Code" /></a>
+  <img src="assets/midas-civil.svg" height="48" alt="MIDAS Civil" />
+</p>
 
-**Simulation** &nbsp;`FEM` &nbsp; `MIDAS Civil` &nbsp; `AutoCAD` &nbsp; `SketchUp`
+**Engineering Software** &nbsp;`MIDAS Civil` &nbsp; `AutoCAD` &nbsp; `SketchUp`
 
-**Optimization & ML** &nbsp;`SIMP topology optimization` &nbsp; `adjoint sensitivity` &nbsp; `neural-network surrogates`
+**Methods** &nbsp;`FEM` &nbsp; `SIMP topology optimization` &nbsp; `adjoint sensitivity` &nbsp; `neural-network surrogates`
 
 **Python** &nbsp;`NumPy` &nbsp; `SciPy` &nbsp; `Matplotlib`
 
