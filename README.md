@@ -11,11 +11,9 @@
 
 ### About Me
 
-B.S. in **Civil Engineering** at **National Chung Hsing University (NCHU)**, Taichung, Taiwan (Sep 2021 – Jun 2026). I started in Soil and Environmental Sciences because of the 2016 Meinong earthquake, then transferred into Civil Engineering in Feb 2023 when I realized I cared more about the buildings than the ground.
+B.S. in **Civil Engineering** at **National Chung Hsing University (NCHU)**, Taichung, Taiwan (Sep 2021 – Jun 2026).
 
-I work on **structural optimization**: making structures stiffer while using less material. That means topology optimization with stiffness, strength and stress constraints, nonlinear structural optimization under buckling and large deformation, and ML-assisted topology optimization that combines neural networks with FEM.
-
-My goal is to work as a **CAE / structural simulation engineer** in advanced manufacturing or aerospace.
+With a civil engineering foundation in structural mechanics, elasticity theory, and computational methods, I focus on computational solid mechanics, finite element methods (FEM), and topology optimization. I aim to transition from macro-level structural safety assessments to advanced mechanical and aerospace product simulations, integrating material behaviors and manufacturing constraints into predictive modeling. In the long term, I plan to become a senior CAE technology leader who uses numerical methods and data-driven mechanics to solve nonlinear problems and shorten product verification in advanced manufacturing.
 
 ---
 
