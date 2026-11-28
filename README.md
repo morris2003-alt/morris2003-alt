@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E8913A&height=160&section=header&text=Wei-Siang%20(Morris)%20Wang&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Civil%20Engineering%20%40%20NCHU%20%7C%20Topology%20Optimization%20%C2%B7%20FEM%20%C2%B7%20CAE&descAlignY=58&descSize=16&descColor=ffffff" width="100%"/>
+<a href="https://github.com/morris2003-alt/topopt-2d#5-aerospace-example-a-wing-rib"><img src="assets/banner.png" alt="Wei-Siang (Morris) Wang — wing rib optimized with my own FEM and topology optimization code" width="100%" /></a>
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:morriswang20030529@gmail.com)
 [![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=githubpages&logoColor=white)](https://morris2003-alt.github.io/)
@@ -84,9 +84,3 @@ Started in the Dept. of Soil and Environmental Sciences, then transferred into C
 **Methods** &nbsp;`FEM` &nbsp; `SIMP topology optimization` &nbsp; `adjoint sensitivity` &nbsp; `neural-network surrogates`
 
 **Python** &nbsp;`NumPy` &nbsp; `SciPy` &nbsp; `Matplotlib`
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E8913A&height=100&section=footer" width="100%"/>
-</div>
