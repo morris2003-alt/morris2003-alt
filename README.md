@@ -4,6 +4,7 @@
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:morriswang20030529@gmail.com)
 [![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=githubpages&logoColor=white)](https://morris2003-alt.github.io/)
+[![Try it in your browser](https://img.shields.io/badge/▶_Try_topology_optimization_in_your_browser-E8913A?style=flat)](https://morris2003-alt.github.io/playground.html)
 
 </div>
 
