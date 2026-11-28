@@ -19,12 +19,32 @@ With a civil engineering foundation in structural mechanics, elasticity theory, 
 
 ### Projects
 
-| | Project | Tools | |
-|---|---|---|---|
-| 🧩 | [**FEM-Based Topology Optimization in Python**](https://github.com/morris2003-alt/topopt-2d) | Python · NumPy · SciPy | Jun – Oct 2026 |
-| 📈 | [**Euler–Bernoulli Beam: FEM and Neural-Network Surrogates**](https://github.com/morris2003-alt/beam-fem-neural-network-surrogate) | MATLAB | Sep 2025 – Oct 2026 |
-| 🌉 | [**Parker Truss Design, Load Testing and Failure Analysis**](https://github.com/morris2003-alt/parker-truss-design-load-testing) | NCHU Structures Laboratory | Feb – Jun 2025 |
-| 🏢 | [**FEA of a Three-Story RC Building (Capstone)**](https://github.com/morris2003-alt/finite-element-analysis-terrain-integration-RC-landmark) | MIDAS Civil · SketchUp · Metashape | Feb – Jun 2024 |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/morris2003-alt/topopt-2d"><img src="assets/topopt.png" alt="Stress-constrained L-bracket designs and stress maps" width="100%" /></a>
+<br /><a href="https://github.com/morris2003-alt/topopt-2d"><b>FEM-Based Topology Optimization in Python</b></a>
+<br /><sub>Python · NumPy · SciPy &nbsp;|&nbsp; Jun – Oct 2026</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/morris2003-alt/beam-fem-neural-network-surrogate"><img src="assets/beam.png" alt="Scheme C vs Scheme B surrogate error versus number of FEM solves" width="100%" /></a>
+<br /><a href="https://github.com/morris2003-alt/beam-fem-neural-network-surrogate"><b>Euler–Bernoulli Beam: FEM and Neural-Network Surrogates</b></a>
+<br /><sub>MATLAB &nbsp;|&nbsp; Sep 2025 – Oct 2026</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/morris2003-alt/parker-truss-design-load-testing"><img src="assets/truss.png" alt="3D model of the bamboo-chopstick Parker truss" width="100%" /></a>
+<br /><a href="https://github.com/morris2003-alt/parker-truss-design-load-testing"><b>Parker Truss Design, Load Testing and Failure Analysis</b></a>
+<br /><sub>NCHU Structures Laboratory &nbsp;|&nbsp; Feb – Jun 2025</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/morris2003-alt/finite-element-analysis-terrain-integration-RC-landmark"><img src="assets/rc-building.png" alt="Three-story RC building model on the reconstructed lakeside terrain" width="100%" /></a>
+<br /><a href="https://github.com/morris2003-alt/finite-element-analysis-terrain-integration-RC-landmark"><b>FEA of a Three-Story RC Building (Capstone)</b></a>
+<br /><sub>MIDAS Civil · SketchUp · Metashape &nbsp;|&nbsp; Feb – Jun 2024</sub>
+</td>
+</tr>
+</table>
 
 Built my own 2D FEM solver and SIMP topology optimizer that match a published benchmark to within **0.002%**, and added a stress constraint that cuts L-bracket corner stress by **19–25%** at a **2–3%** stiffness cost. Rebuilt a beam surrogate around linear superposition so that, with only **20 FEM runs**, it is about **8×** more accurate than a model trained on 350 cases.
 
